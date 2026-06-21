@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="AppFontStyle">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textSize">13sp</item>
+<!--        <item name="android:textStyle">italic</item>-->
+        <item name="android:textColor">@color/icon_tint</item>
+    </style>
+
+    <style name="HFontStyle">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:fontWeight" tools:targetApi="o">800</item>
+        <item name="android:textColor">@color/icon_tint</item>
+    </style>
+    <style name="SubFontStyle">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textSize">11sp</item>
+        <item name="android:textStyle">italic</item>
+        <item name="android:textColor">@color/icon_tint</item>
+    </style>
+
+</resources>

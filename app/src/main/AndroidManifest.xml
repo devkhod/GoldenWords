@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.MANAGE_EXTERNAL_STORAGE"
+        tools:ignore="ScopedStorage" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@drawable/icon_launcher_gr_fi_tn"
+        android:label="@string/app_name"
+        android:roundIcon="@drawable/icon_launcher_gr_fi_tn"
+        android:supportsRtl="false"
+        android:theme="@style/Theme.WiseWords">
+        <activity
+            android:name=".core.search.SearchActivity"
+            android:exported="false" />
+        <activity
+            android:name=".core.mycollection.CollectionDetailsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".core.settings.SettingsActivity"
+            android:exported="false"
+            android:label="@string/title_activity_settings" />
+        <activity
+            android:name=".core.mycollection.CollectionListActivity"
+            android:exported="false" />
+        <activity
+            android:name=".util.ShareActivity"
+            android:exported="false" />
+        <activity
+            android:name=".core.age.fragments.AgeActivity"
+            android:exported="false" />
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="$PACKAGE$.provider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/provider_paths" />
+        </provider>
+
+        <activity
+            android:name=".core.country.CountryActivity"
+            android:exported="false" />
+        <activity
+            android:name=".core.author.AuthorActivity"
+            android:exported="false"
+            android:theme="@style/Base.Theme.WiseWords" />
+        <activity
+            android:name=".core.AppActivity"
+            android:exported="false"
+            android:label="@string/title_activity_app"
+            android:theme="@style/Base.Theme.WiseWords" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>

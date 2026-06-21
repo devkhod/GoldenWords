@@ -1,0 +1,30 @@
+<resources>
+    <!-- Base application theme. -->
+    <style name="Base.Theme.WiseWords" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Основной цвет -->
+        <item name="colorPrimary">@color/primary_light</item>
+        <item name="colorPrimaryVariant">@color/primary_variant_light</item>
+        <item name="colorOnPrimary">@color/on_primary_light</item>
+
+        <!-- Фон и текст -->
+        <item name="android:colorBackground">@color/background_light</item>
+        <item name="android:textColor">@color/text_light</item>
+        <item name="iconTint">@color/icon_light</item>
+        <item name="backgroundTint">@color/background_light</item>
+
+
+
+    </style>
+
+    <style name="Theme.WiseWords" parent="Base.Theme.WiseWords" />
+
+
+<!--    <style name="Theme.WiseWords.NoActionBar">-->
+<!--        <item name="windowActionBar">false</item>-->
+<!--        <item name="windowNoTitle">true</item>-->
+<!--    </style>-->
+
+<!--    <style name="Theme.WiseWords.AppBarOverlay" parent="ThemeOverlay.AppCompat.Dark.ActionBar" />-->
+
+<!--    <style name="Theme.WiseWords.PopupOverlay" parent="ThemeOverlay.AppCompat.Light" />-->
+</resources>

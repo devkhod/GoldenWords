@@ -1,0 +1,13 @@
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <PreferenceCategory app:title="@string/theame_block">
+
+        <SwitchPreferenceCompat
+            android:defaultValue="false"
+            android:key="theme_switch"
+            android:summary="Включите для использования тёмной темы"
+            android:title="Тёмная тема" />
+    </PreferenceCategory>
+
+</PreferenceScreen>

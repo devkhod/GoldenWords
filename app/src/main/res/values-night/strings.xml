@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="share">Поделиться</string>
+    <string name="copy">Скопировать</string>
+    <string name="save_to_collection">Сохранить в коллекцию</string>
+    <string name="bio">Биография</string>
+    <string name="scroll_content_description">Прокручеваемая область</string>
+    <string name="txt_description">Описание</string>
+    <string name="send_as">Отправить как:</string>
+    <string name="send_as_text">Отправить как текст</string>
+    <string name="share_quote">Поделиться изображением</string>
+    <string name="send_as_image">Отправить как изображение</string>
+    <string name="copyright">Мобильное приложение \'Золотые слова!\'</string>
+    <string name="title_activity_share">Поделиться</string>
+    <string name="text_settings">Настройки</string>
+    <string name="text_collection">Коллекции</string>
+    <string name="new_collection">Новая коллекция:</string>
+    <string name="enter_coll_name">Введите название</string>
+    <string name="your_collections">Ваши коллекции:</string>
+    <string name="new_collection_error_text">Такая коллекция уже есть!</string>
+    <string name="btn_settings_desc">Настройки</string>
+    <string name="btn_collections_desc">Коллекции</string>
+    <string name="txt_home">Главная</string>
+    <string name="txt_search">Поиск</string>
+    <string name="srolable_area">srolable area</string>
+    <string name="dark_mode">Темная тема</string>
+    <string name="theame_block">Настройки темы приложения</string>
+    <string name="icon_desc">Иконка</string>
+    <string name="text_quotes">Цитаты</string>
+    <string name="text_periods">Периоды</string>
+    <string name="text_countries">Страны</string>
+    <string name="text_authors">Авторы</string>
+    <string name="collapsing_button">Свернуть|развернуть</string>
+    <string name="seach_hint">Введите слово или фразу</string>
+    <string name="clear_text">Очистить поле ввода</string>
+    <string name="search_res_text">Результаты поиска:</string>
+</resources>

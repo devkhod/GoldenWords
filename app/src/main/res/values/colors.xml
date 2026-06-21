@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary_light">#EA9C27B0</color>
+    <color name="primary_variant_light">#9B33FA</color>
+    <color name="on_primary_light">#E4E3E3</color>
+    <color name="background_light">#FFFFFF</color>
+    <color name="icon_light">#545353</color>
+    <color name="text_light">#D02C2C2C</color>
+
+    <!-- Тёмная тема -->
+    <color name="primary_dark">#BB99FC</color>
+    <color name="primary_variant_dark">#3700B3</color>
+    <color name="on_primary_dark">#686767</color>
+    <color name="background_dark">#444444</color>
+    <color name="text_dark">#FFFFFF</color>
+
+    <color name="black">#090909</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="icon_dark">#F7F7F7</color>
+
+</resources>
